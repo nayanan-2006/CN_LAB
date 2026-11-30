@@ -1,0 +1,3 @@
+Hello!
+This is a TCP socket programming experiment.
+The server is sending this file to the client.
